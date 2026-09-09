@@ -147,7 +147,8 @@ class Flag
             return [FlagEnum::DEFAULT];
         }
 
-        return array_unique($this->flags, SORT_REGULAR) |> array_values(...);
+        // return array_unique($this->flags, SORT_REGULAR) |> array_values(...);
+        return array_values(array_unique($this->flags, SORT_REGULAR));
     }
 
     /**
