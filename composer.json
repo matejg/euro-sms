@@ -22,7 +22,7 @@
   "license": "GPL-3.0-only",
   "minimum-stability": "stable",
   "require": {
-    "php": ">=8.5",
+    "php": ">=8.3",
     "ext-json": "*",
     "ext-mbstring": "*",
     "giggsey/libphonenumber-for-php-lite": "^9.0",
